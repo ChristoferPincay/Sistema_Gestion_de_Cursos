@@ -1,0 +1,32 @@
+<app-header></app-header>
+<div class="container mt-4">
+  @if (error()) {
+    <div class="alert alert-danger" role="alert">{{ error() }}</div>
+  }
+  <div class="row">
+    <div class="col-md-7">
+      <app-course-list [cursos]="cursos()" (eliminar)="eliminarCurso($event)" (estadoCambiado)="cambiarEstado($event)"> </app-course-list>
+    </div>
+    <div class="col-md-5">
+      <app-course-form (cursoAgregada)="agregarNuevaCurso($event)"></app-course-form>
+    </div>
+  </div>
+</div>
+<app-footer></app-footer>
+<!--
+<div class="container mt-4"></div>
+<app-header></app-header>
+
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-5">
+      <app-task-form></app-task-form>
+    </div>
+    <div class="col-md-7">
+      <app-task-list></app-task-list>
+    </div>
+  </div>
+
+  <app-footer></app-footer>
+</div>
+-->

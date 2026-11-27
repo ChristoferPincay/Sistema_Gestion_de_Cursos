@@ -1,0 +1,23 @@
+<div class="course-list">
+  <!--button class="boton" (click)="alternarMensaje()">Mostrar / Ocultar Mensaje</button>
+  <div class="mensaje" *ngIf="mostrarMensaje">
+    <p>Bienvenido a la segunda semana del proyecto Taskflow</p>
+  </div>
+-->
+
+  <div class="tarjeta">
+    <h3>LISTA DE CURSOS</h3>
+
+    <div class="curso" *ngFor="let curso of cursos">
+      <h4>Materia: {{ curso.nombre }}</h4>
+      <p>Docente: {{ curso.docente }}</p>
+
+      <p [ngClass]="curso.estado ? 'Activo' : 'Inactivo'">
+        Estado: {{ curso.estado ? 'Activo' : 'Inactivo' }}
+      </p>
+
+      <button class="boton-secundario" (click)="cambiarEstado(curso)">Cambiar Estado</button>
+      <button class="boton-secundario" (click)="eliminarCurso(curso.id)">Eliminar Curso</button>
+    </div>
+  </div>
+</div>

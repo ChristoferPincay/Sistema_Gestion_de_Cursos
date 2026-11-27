@@ -1,0 +1,57 @@
+/* Contenedor principal */
+.course-list {
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.tarjeta {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  max-width: 460px;
+}
+
+.tarjeta h3 {
+  font-size: 14px;
+  color: #6b7280;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 10px;
+}
+
+.curso {
+  padding: 12px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.curso:last-child {
+  border-bottom: none;
+}
+
+.curso h4 {
+  margin: 0 0 4px 0;
+  color: #111827;
+}
+
+.curso p {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.boton-secundario {
+  font-size: 12px;
+  padding: 5px 12px;
+  margin-right: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #f9fafb;
+  cursor: pointer;
+}
+
+.boton-secundario:hover {
+  background: #e5e7eb;
+}
